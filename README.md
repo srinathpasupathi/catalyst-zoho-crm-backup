@@ -4,6 +4,8 @@ Copies the Zoho CRM modules that you choose to files every night, so your team c
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 **Not tested against a real Zoho CRM.** The job ran on a live Catalyst project, but CRM was a stand-in: a small function that answers like the CRM API, with made-up records. The queries, the list of deleted records and the token from Connections have never met a real CRM. See [Status](#status), and compare a few records yourself before you rely on it.
 
 ## Try CRM's own backup first
