@@ -1,0 +1,19 @@
+{
+  "name": "catalyst-zoho-crm-backup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nightly copy of Zoho CRM modules to files on Catalyst by Zoho",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test --test-timeout=30000",
+    "key": "node dev/key.js",
+    "restore-view": "node dev/restore-view.js"
+  },
+  "devDependencies": {
+    "@zcatalyst/auth": "1.0.1",
+    "@zcatalyst/connections": "1.0.0",
+    "@zcatalyst/datastore": "1.0.0",
+    "@zcatalyst/stratus": "1.1.1"
+  }
+}

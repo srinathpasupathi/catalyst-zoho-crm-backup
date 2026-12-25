@@ -1,0 +1,12 @@
+{
+  "deployment": {
+    "name": "crm_backup_view",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "STRATUS_BUCKET": "replace-with-your-bucket-name",
+      "VIEW_KEY_HASH": "put the hash from npm run key here"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

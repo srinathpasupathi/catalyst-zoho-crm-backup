@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["crm_backup_job", "crm_backup_view"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

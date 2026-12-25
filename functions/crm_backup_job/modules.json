@@ -1,0 +1,5 @@
+{
+  "Leads": ["Last_Name", "First_Name", "Company", "Email", "Phone", "Lead_Status", "Owner"],
+  "Contacts": ["Last_Name", "First_Name", "Email", "Phone", "Account_Name", "Owner"],
+  "Deals": ["Deal_Name", "Stage", "Amount", "Closing_Date", "Account_Name", "Owner"]
+}
